@@ -1,9 +1,9 @@
 {
-  "lastUpdate": "2026-12-04T00:39:09Z",
-  "startDate": "2026-12-03",
-  "startTime": "21:00",
+  "lastUpdate": "2026-12-04T13:30:36Z",
+  "startDate": "2026-12-04",
+  "startTime": "10:00",
   "endDate": "2026-12-04",
-  "endTime": "00:39",
+  "endTime": "13:30",
   "files": [
     "temperature_B12101.json",
     "humidity_B13003.json",
